@@ -1,0 +1,31 @@
+[2025-11-30 06:17:00][notice]Start backing up.
+[2025-11-30 06:17:00][notice]server info fcgi:Off max execution time: 300 wp version:6.8.3 php version:8.0.26 db version:8.0.43 php ini:safe_mode: memory_limit:512M memory_get_usage:28.45 MB memory_get_peak_usage:29.16 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-11-30 06:17:00][notice]Prepare to backup backup_plugin files.
+[2025-11-30 06:17:30][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_plugin.part001.zip index:15161
+[2025-11-30 06:22:12][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_plugin.part001.zip success. index:15161 file size:57.63 MB
+[2025-11-30 06:22:13][notice]Backing up backup_plugin completed.
+[2025-11-30 06:22:13][notice]Prepare to backup backup_uploads files.
+[2025-11-30 06:22:13][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_uploads.part001.zip index:119
+[2025-11-30 06:22:16][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_uploads.part001.zip success. index:119 file size:5.60 MB
+[2025-11-30 06:22:16][notice]Backing up backup_uploads completed.
+[2025-11-30 06:22:16][notice]Prepare to backup backup_content files.
+[2025-11-30 06:22:16][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_content.part001.zip index:7
+[2025-11-30 06:22:16][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_content.part001.zip success. index:7 file size:1.13 KB
+[2025-11-30 06:22:16][notice]Backing up backup_content completed.
+[2025-11-30 06:22:16][notice]Prepare to backup backup_core files.
+[2025-11-30 06:22:18][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_core.part001.zip index:2801
+[2025-11-30 06:26:12][notice]Compressing zip file:localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_core.part001.zip success. index:2801 file size:14.49 MB
+[2025-11-30 06:26:12][notice]Backing up backup_core completed.
+[2025-11-30 06:26:12][notice]Prepare to backup backup_merge files.
+[2025-11-30 06:26:12][notice]Prepare to zip file. file: localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_db.zip
+[2025-11-30 06:26:12][notice]Prepare to zip file. file: localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_themes.zip
+[2025-11-30 06:26:12][notice]Prepare to zip file. file: localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_plugin.zip
+[2025-11-30 06:28:15][notice]Adding zip files completed.localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_all.part001.zip, filesize: 54.24 MB
+[2025-11-30 06:31:49][notice]Prepare to zip file. file: localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_uploads.zip
+[2025-11-30 06:31:49][notice]Adding zip files completed.localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_all.part001.zip, filesize: 59.83 MB
+[2025-11-30 06:31:49][notice]Prepare to zip file. file: localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_content.zip
+[2025-11-30 06:31:50][notice]Adding zip files completed.localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_all.part001.zip, filesize: 59.83 MB
+[2025-11-30 06:35:51][notice]Prepare to zip file. file: localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_core.zip
+[2025-11-30 06:35:53][notice]Adding zip files completed.localhost_second-int_wpvivid-d35b5e40608fa_2025-11-30-06-03_backup_all.part001.zip, filesize: 73.88 MB
+[2025-11-30 06:35:53][notice]Backing up backup_merge completed.
+[2025-11-30 06:35:53][notice]Backup completed.

@@ -1,0 +1,112 @@
+Log created: 2025-11-30 07:35:28
+Type: backup
+[2025-11-30 07:35:31][notice]Start backing up.
+[2025-11-30 07:35:31][notice]server info fcgi:Off max execution time: 300 wp version:6.8.3 php version:8.0.26 db version:8.0.43 php ini:safe_mode: memory_limit:512M memory_get_usage:37.61 MB memory_get_peak_usage:38.30 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-11-30 07:35:31][notice]Prepare to backup backup_db files.
+[2025-11-30 07:35:31][notice]Start exporting database.
+[2025-11-30 07:35:31][notice]Preparing to dump table wp_nextend2_smartslider3_generators
+[2025-11-30 07:35:31][notice]Preparing to dump table wp_wc_category_lookup
+[2025-11-30 07:35:31][notice]Preparing to dump table wp_wc_reserved_stock
+[2025-11-30 07:35:31][notice]Preparing to dump table wp_woocommerce_shipping_zone_methods
+[2025-11-30 07:35:31][notice]Preparing to dump table wp_woocommerce_shipping_zones
+[2025-11-30 07:35:31][notice]Preparing to dump table wp_wpforms_logs
+[2025-11-30 07:35:31][notice]Preparing to dump table wp_wpforms_tasks_meta
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_actionscheduler_claims
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_actionscheduler_groups
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_e_events
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_links
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_nextend2_image_storage
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_nextend2_smartslider3_sliders_xref
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_term_relationships
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_wc_admin_note_actions
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_wc_product_attributes_lookup
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_wc_product_download_directories
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_wc_rate_limits
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_wc_tax_rate_classes
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_wc_webhooks
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_woocommerce_attribute_taxonomies
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_woocommerce_log
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_woocommerce_order_items
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_woocommerce_payment_tokens
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_actionscheduler_logs
+[2025-11-30 07:35:32][notice]Preparing to dump table wp_commentmeta
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_litespeed_url
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_snippets
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_term_taxonomy
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_termmeta
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_terms
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_usermeta
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_wc_customer_lookup
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_wc_download_log
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_wc_order_coupon_lookup
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_wc_order_tax_lookup
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_woocommerce_api_keys
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_woocommerce_order_itemmeta
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_woocommerce_payment_tokenmeta
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_woocommerce_sessions
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_woocommerce_shipping_zone_locations
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_woocommerce_tax_rate_locations
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_users
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_wc_admin_notes
+[2025-11-30 07:35:33][notice]Preparing to dump table wp_wc_order_stats
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_wpforms_payment_meta
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_nextend2_section_storage
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_nextend2_smartslider3_sliders
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_woocommerce_downloadable_product_permissions
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_woocommerce_tax_rates
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_comments
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_litespeed_url_file
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_wc_order_product_lookup
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_wc_product_meta_lookup
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_actionscheduler_actions
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_nextend2_smartslider3_slides
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_wpforms_payments
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_postmeta
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_posts
+[2025-11-30 07:35:34][notice]Preparing to dump table wp_options
+[2025-11-30 07:35:35][notice]Exporting database finished.
+[2025-11-30 07:35:35][notice]Start compressing database
+[2025-11-30 07:35:35][notice]Prepare to zip file. file: localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_db.sql
+[2025-11-30 07:35:35][notice]Adding zip files completed.localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_db.part001.zip, filesize: 640.10 KB
+[2025-11-30 07:35:35][notice]Compressing database completed
+[2025-11-30 07:35:35][notice]Backing up backup_db completed.
+[2025-11-30 07:35:35][notice]Prepare to backup backup_themes files.
+[2025-11-30 07:35:39][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_themes.part001.zip index:1892
+[2025-11-30 07:37:14][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_themes.part001.zip success. index:1892 file size:16.24 MB
+[2025-11-30 07:37:15][notice]Backing up backup_themes completed.
+[2025-11-30 07:37:15][notice]Prepare to backup backup_plugin files.
+[2025-11-30 07:37:49][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_plugin.part001.zip index:15161
+[2025-11-30 07:46:31][notice]Start backing up.
+[2025-11-30 07:46:31][notice]server info fcgi:Off max execution time: 300 wp version:6.8.3 php version:8.0.26 db version:8.0.43 php ini:safe_mode: memory_limit:512M memory_get_usage:28.46 MB memory_get_peak_usage:29.17 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-11-30 07:46:31][notice]Prepare to backup backup_plugin files.
+[2025-11-30 07:47:03][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_plugin.part001.zip index:15161
+[2025-11-30 07:50:12][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_plugin.part001.zip success. index:15161 file size:57.63 MB
+[2025-11-30 07:50:12][error]Task timed out.
+[2025-11-30 07:50:14][notice]Backing up backup_plugin completed.
+[2025-11-30 07:50:15][notice]Prepare to backup backup_uploads files.
+[2025-11-30 07:50:15][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_uploads.part001.zip index:123
+[2025-11-30 07:50:16][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_uploads.part001.zip success. index:123 file size:5.60 MB
+[2025-11-30 07:50:16][notice]Backing up backup_uploads completed.
+[2025-11-30 07:50:16][notice]Prepare to backup backup_content files.
+[2025-11-30 07:50:16][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_content.part001.zip index:7
+[2025-11-30 07:50:16][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_content.part001.zip success. index:7 file size:1.13 KB
+[2025-11-30 07:50:17][notice]Backing up backup_content completed.
+[2025-11-30 07:50:17][notice]Prepare to backup backup_core files.
+[2025-11-30 07:50:21][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_core.part001.zip index:2801
+[2025-11-30 07:50:40][notice]Compressing zip file:localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_core.part001.zip success. index:2801 file size:14.49 MB
+[2025-11-30 07:50:41][notice]Backing up backup_core completed.
+[2025-11-30 07:50:41][notice]Prepare to backup backup_merge files.
+[2025-11-30 07:50:41][notice]Prepare to zip file. file: localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_db.zip
+[2025-11-30 07:50:41][notice]Adding zip files completed.localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_all.part001.zip, filesize: 636.96 KB
+[2025-11-30 07:50:41][notice]Prepare to zip file. file: localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_themes.zip
+[2025-11-30 07:50:42][notice]Adding zip files completed.localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_all.part001.zip, filesize: 16.56 MB
+[2025-11-30 07:50:43][notice]Prepare to zip file. file: localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_plugin.zip
+[2025-11-30 07:50:48][notice]Adding zip files completed.localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_all.part001.zip, filesize: 70.80 MB
+[2025-11-30 07:50:50][notice]Prepare to zip file. file: localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_uploads.zip
+[2025-11-30 07:50:51][notice]Adding zip files completed.localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_all.part001.zip, filesize: 76.39 MB
+[2025-11-30 07:50:51][notice]Prepare to zip file. file: localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_content.zip
+[2025-11-30 07:50:51][notice]Adding zip files completed.localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_all.part001.zip, filesize: 76.39 MB
+[2025-11-30 07:50:51][notice]Prepare to zip file. file: localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_core.zip
+[2025-11-30 07:50:53][notice]Adding zip files completed.localhost_second-int_wpvivid-7d516c19e2342_2025-11-30-07-35_backup_all.part001.zip, filesize: 90.45 MB
+[2025-11-30 07:50:55][notice]Backing up backup_merge completed.
+[2025-11-30 07:50:55][notice]Backup completed.
